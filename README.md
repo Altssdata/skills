@@ -12,7 +12,7 @@ Choose the workflow that matches the request:
 | --- | --- |
 | [altss-public-research](skills/altss-public-research/SKILL.md) | Read and cite public Altss information and inspect published offers. |
 | [altss-profile-verification](skills/altss-profile-verification/SKILL.md) | Match an organization, check source evidence and dates, and prepare factual corrections. |
-| [altss-listing-preparation](skills/altss-listing-preparation/SKILL.md) | Prepare a Basic listing, Enhanced enquiry or correction for the manual email-review process. |
+| [altss-listing-preparation](skills/altss-listing-preparation/SKILL.md) | Prepare a free public listing request or factual correction for Altss to review by email. |
 
 These instructions prepare research and drafts. They do not send email, publish profiles or make payments by themselves.
 
@@ -58,7 +58,7 @@ node scripts/verify.mjs --live
 
 [provenance.json](provenance.json) records the public source, SHA-256 digest and byte count. A digest checks integrity. Confirm publisher identity through Altss's own domain and official links before trusting a copy. The live check will fail when the website publishes a different revision; review the changed public instructions before updating this package.
 
-[additional-provenance.json](additional-provenance.json) binds the two unchanged focused workflows to their own canonical URLs, byte counts and digests. The original public-research provenance is preserved verbatim in [provenance-history/public-research-20261021.json](provenance-history/public-research-20261021.json).
+[additional-provenance.json](additional-provenance.json) binds the two focused workflows to their own canonical URLs, byte counts and digests. The original public-research provenance is preserved verbatim in [provenance-history/public-research-20261021.json](provenance-history/public-research-20261021.json).
 
 ## Public references
 
