@@ -4,7 +4,9 @@ Read and cite Altss public pages, compare published offers and distinguish sourc
 
 The instruction file mirrors the [canonical public skill](https://altss.com/skills/altss-public-research/SKILL.md). It includes no credentials or executable helpers. It does not provide premium intelligence, private contacts, authenticated application access or authority to purchase anything.
 
-**Reviewed instruction revision:** These instructions match website source [5ee54a9e](https://github.com/Altssdata/website/commit/5ee54a9e42ae86baeac5f7abd01a5cec6f982628). This revision describes demos as optional walkthroughs of coverage and workflows. It changes no prices or access rights. [provenance.json](provenance.json) records the artifact review and verification scope; earlier live provenance remains preserved verbatim in [provenance-history](provenance-history). Run the live check below to verify the currently published canonical bytes. This package does not certify the separate Console credential lifecycle.
+**Reviewed instruction revision**
+
+The instructions match [the December 18 website source](https://github.com/Altssdata/website/commit/fcbe499553b49bbf5755e254f1bb7b963291d170). They describe demos for published plans, separate written agreements for Altss Data and the prices customers see in Console before a run. [provenance.json](provenance.json) records the artifact review and verification scope; earlier live provenance remains preserved verbatim in [provenance-history](provenance-history). Run the live check below to verify the currently published canonical bytes. This package does not certify the separate Console credential lifecycle.
 
 Choose the workflow that matches the request:
 
