@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "skill": "altss-public-research",
+  "publisher": {
+    "name": "Altss",
+    "website": "https://altss.com"
+  },
+  "artifact": {
+    "path": "skills/altss-public-research/SKILL.md",
+    "sourceUrl": "https://altss.com/skills/altss-public-research/SKILL.md",
+    "sha256": "57e88b00c9ac694da3fa29cddef4a6e698aa7eb04e34f05377f7388662d2daae",
+    "bytes": 3795
+  },
+  "generatedAt": "2026-11-21T01:50:02.491689+00:00",
+  "scope": "Portable instructions for reading and citing public information. No credentials, premium records or transaction authority.",
+  "publication": {
+    "status": "candidate",
+    "websiteRepository": "https://github.com/Altssdata/website",
+    "websitePullRequest": "https://github.com/Altssdata/website/pull/398",
+    "websiteCommit": "bfabd50f7af16c00e3d6b409248e343931b75021",
+    "reviewedArtifactSha256": "57e88b00c9ac694da3fa29cddef4a6e698aa7eb04e34f05377f7388662d2daae",
+    "reviewedAt": "2026-11-21T01:50:02.491689+00:00",
+    "verification": "Byte comparison with the skill rendered from the website candidate. Production publication requires a matching canonical artifact."
+  },
+  "history": [
+    {
+      "path": "provenance-history/public-research-20261021.json",
+      "description": "Unchanged original canonical artifact provenance, retained verbatim."
+    },
+    {
+      "path": "provenance-history/public-research-candidate-20261110.json",
+      "description": "Unchanged candidate provenance, including its earlier observed production digest and publication hold, retained verbatim."
+    },
+    {
+      "path": "provenance-history/public-research-live-20261111-000133.json",
+      "description": "Previous live canonical provenance, retained verbatim before the public-only OpenAPI URL correction."
+    },
+    {
+      "path": "provenance-history/public-research-live-20261111-205139.json",
+      "description": "Previous live canonical provenance retained verbatim before the optional-demo wording correction."
+    },
+    {
+      "path": "provenance-history/public-research-20261115.json",
+      "description": "Previous public research skill provenance before the Console marketplace update."
+    }
+  ]
+}

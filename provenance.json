@@ -8,19 +8,19 @@
   "artifact": {
     "path": "skills/altss-public-research/SKILL.md",
     "sourceUrl": "https://altss.com/skills/altss-public-research/SKILL.md",
-    "sha256": "57e88b00c9ac694da3fa29cddef4a6e698aa7eb04e34f05377f7388662d2daae",
-    "bytes": 3795
+    "sha256": "b9907626c6b82d2958a3d7fcd6a5f5e9645b18fb5d0e92ae0e5baddcd1b732d4",
+    "bytes": 3889
   },
-  "generatedAt": "2026-11-21T01:50:02.491689+00:00",
+  "generatedAt": "2026-12-18T12:56:59.503528+00:00",
   "scope": "Portable instructions for reading and citing public information. No credentials, premium records or transaction authority.",
   "publication": {
     "status": "candidate",
     "websiteRepository": "https://github.com/Altssdata/website",
-    "websitePullRequest": "https://github.com/Altssdata/website/pull/398",
-    "websiteCommit": "bfabd50f7af16c00e3d6b409248e343931b75021",
-    "reviewedArtifactSha256": "57e88b00c9ac694da3fa29cddef4a6e698aa7eb04e34f05377f7388662d2daae",
-    "reviewedAt": "2026-11-21T01:50:02.491689+00:00",
-    "verification": "Byte comparison with the skill rendered from the website candidate. Production publication requires a matching canonical artifact."
+    "websitePullRequest": "https://github.com/Altssdata/website/pull/485",
+    "websiteCommit": "fcbe499553b49bbf5755e254f1bb7b963291d170",
+    "reviewedArtifactSha256": "b9907626c6b82d2958a3d7fcd6a5f5e9645b18fb5d0e92ae0e5baddcd1b732d4",
+    "reviewedAt": "2026-12-18T12:56:59.503528+00:00",
+    "verification": "The canonical website artifact matches the website source before and after the December 18 release. The review covered demo eligibility, separate written dataset licenses, Console discovery and per-run pricing. It grants no additional access."
   },
   "history": [
     {
@@ -42,6 +42,10 @@
     {
       "path": "provenance-history/public-research-20261115.json",
       "description": "Previous public research skill provenance before the Console marketplace update."
+    },
+    {
+      "path": "provenance-history/public-research-20261121.json",
+      "description": "Previous public research provenance before aligning demo language, dataset licenses and Console pricing with the canonical website."
     }
   ]
 }
